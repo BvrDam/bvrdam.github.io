@@ -4,9 +4,22 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#090a0c">
 <title>BeaverDam • Cinema Library</title>
-<style>body{margin:0;background:#090a0c;color:#fafafa;font:16px system-ui}iframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:#090a0c}aside{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);background:#1c1c1e;padding:14px;border-radius:12px;text-align:center}a{color:#ffd042}</style>
+<style>body{margin:0;background:#090a0c;color:#fafafa;font:16px system-ui}body{height:100vh;height:100dvh;display:grid;grid-template-rows:minmax(0,1fr) auto}iframe{display:block;min-height:0;width:100%;height:100%;border:0;background:#090a0c}aside{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);background:#1c1c1e;padding:14px;border-radius:12px;text-align:center}a{color:#ffd042}
+footer{background:#101114;border-top:1px solid #292a2d;color:#ccc;font:13px/1.5 system-ui;text-align:center;max-height:48vh;overflow:auto;padding-bottom:env(safe-area-inset-bottom)}
+summary{cursor:pointer;color:#ffd042;font-weight:600;padding:8px 12px}
+summary:focus-visible{outline:2px solid #ffd042;outline-offset:-3px}
+footer p{max-width:68ch;margin:0 auto 12px;padding:0 20px;text-align:left;font-size:14px}
+</style>
 </head><body>
 <iframe title="BeaverDam" src="https://beaverdam.remarkablehawk8.chatgpt.site/" allowfullscreen referrerpolicy="no-referrer"></iframe>
+<footer>
+<details>
+<summary>Copyright &amp; rights notice</summary>
+<p>BeaverDam is an independent, noncommercial film and television journal. Personal ratings and reviews reflect the author’s opinions.</p>
+<p>Posters, stills, logos, and linked trailers belong to their respective rights holders. BeaverDam uses artwork to identify titles and links to trailers for reference. No affiliation with or endorsement by any studio, distributor, or streaming service is implied.</p>
+<p>Rights holders can <a href="https://github.com/BvrDam/bvrdam.github.io/issues/new?title=Rights%20inquiry" target="_blank" rel="noopener noreferrer">request a correction or removal</a>. Include the title, the material in question, and a link to the original work. Reports are public, so please omit private information.</p>
+</details>
+</footer>
 <aside hidden>Having trouble loading? <a href="https://beaverdam.remarkablehawk8.chatgpt.site/">Open BeaverDam directly</a></aside>
 <script>const hint=document.querySelector('aside'),timer=setTimeout(()=>hint.hidden=false,15000);document.querySelector('iframe').onload=()=>{clearTimeout(timer);hint.hidden=true}</script>
 </body></html>
